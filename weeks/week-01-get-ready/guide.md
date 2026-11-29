@@ -94,6 +94,33 @@ It's **public**: anyone with the link can read it, which is how you'll show your
 
 GitHub has emailed you: *"invited you to collaborate on gradsfoundry/prabakak-cloud-native-platform"*. Click **View invitation → Accept**. (Or open https://github.com/gradsfoundry/prabakak-cloud-native-platform/invitations while signed in to GitHub.)
 
+### Sign in to GitHub from the terminal
+
+Your laptop needs to prove to GitHub that it's you, before Git can save your work there. **GitHub CLI** (`gh`) is GitHub's own tool for the terminal, and it handles that sign-in.
+
+**Install it:** [cli.github.com](https://cli.github.com/). The default options are fine. Then close VS Code completely and open it again.
+
+**Sign in:**
+```
+gh auth login
+```
+It asks a few questions. Use the arrow keys and **Enter**:
+1. **Where do you use GitHub?** → `GitHub.com`
+2. **Preferred protocol?** → `HTTPS`
+3. **Authenticate Git with your GitHub credentials?** → `Yes`
+4. **How would you like to authenticate?** → `Login with a web browser`
+
+It shows a one-time code, like `ABCD-1234`. Press **Enter**: your browser opens. Type the code, click **Continue**, then **Authorize**.
+
+**Check it:**
+```
+gh auth status
+```
+```
+✓ Logged in to github.com account akash-prabakaran
+```
+(It shows your own username.) That's it: from now on, `git push` and `git pull` work without asking for a password.
+
 ### Get it onto your laptop
 
 In the VS Code terminal:
@@ -169,7 +196,7 @@ Your commit is only on your laptop so far. Send it to GitHub:
 ```
 git push
 ```
-**The first time**, a window opens asking you to sign in to GitHub. Choose **Sign in with your browser**, sign in, and click **Authorize**. Git remembers you after this, so you only do it once.
+You signed in with `gh auth login` in step 4, so it just works. (If it ever asks for a password, run `gh auth login` again.)
 
 Open https://github.com/gradsfoundry/prabakak-cloud-native-platform and refresh. `notes.md` is there, and your commits are in the history (click **commits**).
 
@@ -611,6 +638,7 @@ git pull
 
 | Command | What it does |
 |---|---|
+| `gh auth login`, `gh auth status` | sign in to GitHub from the terminal, and check it |
 | `git clone URL` | download a repo to your laptop |
 | `git status` | what has changed |
 | `git diff` | exactly which lines changed |
