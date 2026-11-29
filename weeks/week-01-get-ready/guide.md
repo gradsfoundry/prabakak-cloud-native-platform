@@ -46,13 +46,15 @@ This is the **terminal**. You type a command, press **Enter**, and the computer 
 
 GitHub is where code is kept and shared online. Almost every company uses it, or something just like it.
 
-**Sign up:** [github.com/signup](https://github.com/signup), with your **personal email**.
+**You're reading this guide on GitHub right now**, in a repo we made for you. To work in it, you need your own GitHub account.
 
-Choose your **username** with care: employers will see it. Your name works well, for example `akash-prabakaran`.
+**Sign up:** [github.com/signup](https://github.com/signup), with your **personal email**. (Already have an account? You can use it.)
 
-GitHub sends a code to your email to check it's you. It may also ask you to set up **two-factor authentication** (a code from an app on your phone each time you sign in). Follow its steps; it keeps your account safe.
+- **Choose your username with care:** employers will see it. Your name works well, for example `akash-prabakaran`.
+- GitHub emails you a code to check it's you.
+- It may ask you to set up **two-factor authentication**: a code from an app on your phone each time you sign in. Follow its steps; it keeps your account safe.
 
-**Then send us your GitHub username.** We'll give you access to your repo, and GitHub will email you an invitation. Carry on with step 3 while you wait.
+**Then send us your GitHub username:** reply to the message that gave you the link to this guide. We'll give you access to your repo, and GitHub will email you an invitation (step 4). Carry on with step 3 while you wait.
 
 ---
 
@@ -86,7 +88,7 @@ A **repo** (repository) is a project folder whose history Git keeps. Yours has b
 
 **https://github.com/gradsfoundry/prabakak-cloud-native-platform**
 
-It's **public**: anyone with the link can read it, which is how you'll show your work to others. But **only you can change it**.
+It's **public**: anyone with the link can read it, which is how you'll show your work to others. But **only you can change it**, apart from your team, who'll add things like each new week's guide. That's why you need the invitation below.
 
 ### Accept the invitation
 
