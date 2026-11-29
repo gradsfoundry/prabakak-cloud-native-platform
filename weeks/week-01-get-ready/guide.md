@@ -142,7 +142,11 @@ A new VS Code window opens with your repo: you'll see `README.md` and the `weeks
 
 This is what you'll do many times a day: **change → add → commit**.
 
-**Make a new file.** In VS Code, create a file called `notes.md` in your repo (right-click in the panel on the left → **New File**). Type `My notes for week 1` and save (**Ctrl+S**).
+**Make a new file.** In VS Code, create a file called `notes.md` in your repo (right-click in the panel on the left → **New File**). Type this, and save (**Ctrl+S**):
+```
+# My notes for week 1
+```
+`.md` files are **Markdown**: plain text with a little formatting. A line starting with `#` is a heading. Almost every project's README is written this way.
 
 **See what changed:**
 ```
@@ -162,7 +166,13 @@ git commit -m "Start my week 1 notes"
 - `git add` picks which changes go into the snapshot.
 - `git commit` saves the snapshot, with a short message saying **what** you changed.
 
-**Change it, and see exactly what changed.** Add a line to `notes.md`, `Git saves snapshots of my work.`, and save. Then:
+**Change it, and see exactly what changed.** Add a new line at the end of `notes.md`, and save:
+```
+- Git saves snapshots of my work.
+```
+(A line starting with `- ` is a list item. In Markdown, lines next to each other are joined into one, so start each note with `- ` to keep it on its own line.)
+
+Then:
 ```
 git status
 git diff
@@ -202,11 +212,11 @@ Open https://github.com/gradsfoundry/prabakak-cloud-native-platform and refresh.
 
 `git push` sends your commits to GitHub.
 
-Do one more round on your own: add a few lines to `notes.md` about your day, then **add → commit → push**. Check it appears on GitHub.
+Do one more round on your own: add a few notes about your day to `notes.md`, each on its own line starting with `- `, then **add → commit → push**. Check it appears on GitHub.
 
 ### Get changes from GitHub: fetch and pull
 
-The code on GitHub can change without you: a teammate pushes, or someone edits on the website. Try it. On github.com, open `notes.md` in your repo, click the ✏️ (**Edit**), add a line `Edited on GitHub.`, and click **Commit changes**.
+The code on GitHub can change without you: a teammate pushes, or someone edits on the website. Try it. On github.com, open `notes.md` in your repo, click the ✏️ (**Edit**), add a line `- Edited on GitHub.`, and click **Commit changes**.
 
 Your laptop doesn't know yet. Ask GitHub what's new:
 ```
