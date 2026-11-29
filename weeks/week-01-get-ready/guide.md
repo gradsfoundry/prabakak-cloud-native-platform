@@ -224,16 +224,41 @@ git fetch
 git status
 ```
 ```
-Your branch is behind 'origin/main' by 1 commit
+Your branch is behind 'origin/main' by 1 commit, and can be fast-forwarded.
 ```
-- `git fetch` downloads what's new on GitHub, **without changing your files**. It lets you see what's coming first.
-- `origin` is Git's name for your repo on GitHub, so `origin/main` is "main, as it is on GitHub".
+`git fetch` downloads what's new on GitHub, **without changing your files**. Now Git knows two versions:
+- `main`: your branch, as it is on your laptop
+- `origin/main`: the same branch, as it is on GitHub (`origin` is Git's name for your repo on GitHub)
 
-Now take the change:
+**See what's coming, before you take it.** Which commits are new?
+```
+git log --oneline main..origin/main
+```
+```
+c81d2fa Update notes.md
+```
+(`main..origin/main` means "what's on GitHub that isn't on my laptop yet". GitHub named the commit for you when you edited on the website.)
+
+And exactly what changed?
+```
+git diff main origin/main
+```
+```
++- Edited on GitHub.
+```
+The `+` means "this line will be added". (Press **q** to close it if it fills the screen.)
+
+**Now take the change:**
 ```
 git pull
 ```
-Open `notes.md` on your laptop: the new line is there. `git pull` is **fetch, then bring the changes into your files**. Most days you'll just run `git pull`, especially before you start new work.
+```
+Fast-forward
+ notes.md | 1 +
+```
+Look at `notes.md` in VS Code: the new line is there. `git pull` is **fetch, then bring the changes into your files**.
+
+Most days you'll just run `git pull`, especially before you start new work. When you want to look before you take, `git fetch` and `git diff main origin/main` are how.
 
 ---
 
@@ -658,6 +683,7 @@ git pull
 | `git push` | send your commits to GitHub |
 | `git pull` | get the latest from GitHub |
 | `git fetch` | see what's new on GitHub, without changing your files |
+| `git diff main origin/main` | exactly what's changed on GitHub, before you pull |
 | `git checkout -b NAME` | make a new branch and move to it |
 | `git checkout main` | go back to `main` |
 | `git branch` | list your branches |
