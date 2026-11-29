@@ -54,7 +54,7 @@ GitHub is where code is kept and shared online. Almost every company uses it, or
 - GitHub emails you a code to check it's you.
 - It may ask you to set up **two-factor authentication**: a code from an app on your phone each time you sign in. Follow its steps; it keeps your account safe.
 
-**Then send us your GitHub username:** reply to the message that gave you the link to this guide. We'll give you access to your repo, and GitHub will email you an invitation (step 4). Carry on with step 3 while you wait.
+**Then email your GitHub username to [admin.gradsfoundry@gmail.com](mailto:admin.gradsfoundry@gmail.com).** We'll give you access to your repo, and GitHub will email you an invitation (step 4). Carry on with step 3 while you wait.
 
 ---
 
@@ -658,6 +658,6 @@ git pull
 
 ## Done?
 
-When everything in **By the end of this week** is ticked, your repo has your commits, your notes, `about-me.md`, your three scripts, and two merged pull requests. Let us know you're done.
+When everything in **By the end of this week** is ticked, your repo has your commits, your notes, `about-me.md`, your three scripts, and two merged pull requests. Email [admin.gradsfoundry@gmail.com](mailto:admin.gradsfoundry@gmail.com) to say you're done.
 
 **Next week you'll join the team and get your first real task.** It arrives here, in this repo, as a pull request. 🎉
