@@ -1,0 +1,1 @@
+Hi, I'm Akash Prabakaran. I previously worked as a Software Engineer at an organization. Currently, I'm learning a new set of skills to advance my career. Apart from this, I have a strong interest in sports and business. In the future, I hope to combine these passions to contribute to the sports industry both for enjoyment and financial gain.
